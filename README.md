@@ -15,3 +15,5 @@ Repositório dedicado às atividades práticas de Ciência de Dados - 24T56.
 - aula 06: https://oandrefonseca.github.io/data-science/aulas/06-imputacao-normalizacao-dados.html
 
 - aula 07: https://oandrefonseca.github.io/data-science/aulas/07-inferencia-estatistica.html
+
+- aula 08: https://oandrefonseca.github.io/data-science/aulas/08-testes-parametricos.html

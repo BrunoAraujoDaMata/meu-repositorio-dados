@@ -19,3 +19,5 @@ Repositório dedicado às atividades práticas de Ciência de Dados - 24T56.
 - aula 08: https://oandrefonseca.github.io/data-science/aulas/08-testes-parametricos.html
 
 - aula 09: https://oandrefonseca.github.io/data-science/aulas/09-testes-nao-parametricos.html
+
+- aula 10: https://oandrefonseca.github.io/data-science/aulas/10-regressao-linear.html
